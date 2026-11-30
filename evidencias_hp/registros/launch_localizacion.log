@@ -1,0 +1,5 @@
+1796011967.6934879 [INFO] [launch]: All log files can be found below ~/.ros/log/2026-11-29-23-12-47-691369-HP-62322
+1796011967.6937785 [INFO] [launch]: Default logging verbosity is set to INFO
+1796011967.8828239 [INFO] [map_server-1]: process started with pid [62323]
+1796011967.8831887 [INFO] [amcl-2]: process started with pid [62325]
+1796011967.8833382 [INFO] [lifecycle_manager-3]: process started with pid [62327]

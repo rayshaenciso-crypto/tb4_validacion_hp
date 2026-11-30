@@ -1,0 +1,16 @@
+# Artefactos ROS 2 / colcon
+build/
+install/
+log/
+build_real/
+install_real/
+log_real/
+
+# Entorno local y archivos temporales
+.vscode/
+__pycache__/
+*.pyc
+*.bak
+*.backup
+*.swp
+.env

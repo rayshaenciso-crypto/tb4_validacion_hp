@@ -1,0 +1,93 @@
+[INFO] [1796011903.861623381] [gz_ros2_control]: connected to service!! robot_state_publisher asking for robot_description
+[INFO] [1796011903.866247108] [gz_ros2_control]: Received URDF from param server
+[INFO] [1796011903.869289687] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['bumper_joint'] (Entity='841') is skipped.
+[INFO] [1796011903.869323393] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['front_caster_joint'] (Entity='842') is skipped.
+[INFO] [1796011903.869333730] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['front_left_bottom_weight_block_joint'] (Entity='843') is skipped.
+[INFO] [1796011903.869341343] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['front_left_top_weight_block_joint'] (Entity='844') is skipped.
+[INFO] [1796011903.869353062] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['front_right_bottom_weight_block_joint'] (Entity='845') is skipped.
+[INFO] [1796011903.869363279] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['front_right_top_weight_block_joint'] (Entity='846') is skipped.
+[INFO] [1796011903.869370051] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['imu_joint'] (Entity='847') is skipped.
+[INFO] [1796011903.869376261] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['ir_intensity_front_center_left_joint'] (Entity='848') is skipped.
+[INFO] [1796011903.869383163] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['ir_intensity_front_center_right_joint'] (Entity='849') is skipped.
+[INFO] [1796011903.869393700] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['ir_intensity_front_left_joint'] (Entity='850') is skipped.
+[INFO] [1796011903.869402395] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['ir_intensity_front_right_joint'] (Entity='851') is skipped.
+[INFO] [1796011903.869411199] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['ir_intensity_left_joint'] (Entity='852') is skipped.
+[INFO] [1796011903.869420965] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['ir_intensity_right_joint'] (Entity='853') is skipped.
+[INFO] [1796011903.869426755] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['ir_intensity_side_left_joint'] (Entity='854') is skipped.
+[INFO] [1796011903.869432485] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['ir_omni_joint'] (Entity='855') is skipped.
+[INFO] [1796011903.869438464] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['mouse_joint'] (Entity='856') is skipped.
+[INFO] [1796011903.869447980] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['front_left_tower_standoff_joint'] (Entity='857') is skipped.
+[INFO] [1796011903.869453730] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['front_right_tower_standoff_joint'] (Entity='858') is skipped.
+[INFO] [1796011903.869459389] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['oakd_camera_bracket_joint'] (Entity='859') is skipped.
+[INFO] [1796011903.869465089] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['oakd_joint'] (Entity='860') is skipped.
+[INFO] [1796011903.869470958] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['oakd_imu_joint'] (Entity='861') is skipped.
+[INFO] [1796011903.869477049] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['oakd_left_camera_joint'] (Entity='862') is skipped.
+[INFO] [1796011903.869482718] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['oakd_left_camera_optical_joint'] (Entity='863') is skipped.
+[INFO] [1796011903.869488408] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['oakd_rgb_camera_joint'] (Entity='864') is skipped.
+[INFO] [1796011903.869494568] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['oakd_rgb_camera_optical_joint'] (Entity='865') is skipped.
+[INFO] [1796011903.869500478] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['oakd_right_camera_joint'] (Entity='866') is skipped.
+[INFO] [1796011903.869506227] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['oakd_right_camera_optical_joint'] (Entity='867') is skipped.
+[INFO] [1796011903.869512688] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['rear_left_tower_standoff_joint'] (Entity='868') is skipped.
+[INFO] [1796011903.869522634] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['rear_right_tower_standoff_joint'] (Entity='869') is skipped.
+[INFO] [1796011903.869562531] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['rplidar_joint'] (Entity='870') is skipped.
+[INFO] [1796011903.869571345] [gz_ros2_control]: [gz_ros2_control] Fixed joint ['tower_sensor_plate_joint'] (Entity='871') is skipped.
+[INFO] [1796011903.876034141] [gz_ros2_control]: The position_proportional_gain has been set to: 0.1
+[INFO] [1796011903.876143753] [gz_ros2_control]: Loading joint: left_wheel_joint
+[INFO] [1796011903.876170948] [gz_ros2_control]: 	State:
+[INFO] [1796011903.876184731] [gz_ros2_control]: 		 velocity
+[INFO] [1796011903.876196351] [gz_ros2_control]: 		 position
+[INFO] [1796011903.876206477] [gz_ros2_control]: 	Command:
+[INFO] [1796011903.876216484] [gz_ros2_control]: 		 velocity
+[INFO] [1796011903.876886748] [gz_ros2_control]: Loading sensor: imu
+[INFO] [1796011903.876918151] [gz_ros2_control]: 	State:
+[WARN] [1796011903.876930251] [gz_ros2_control]: IMU sensor 'imu' not found in hardware_info, skipping.
+[INFO] [1796011903.877420656] [resource_manager]: Initialize hardware 'left_wheel_controller' 
+[WARN] [1796011903.877477430] [gz_ros2_control]: The ign_ros2_control plugin got renamed to gz_ros2_control.
+Update the <ros2_control> tag and gazebo plugin to
+<hardware>
+  <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+</hardware>
+<gazebo>
+  <plugin filename="gz_ros2_control-system"name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+    ...
+  </plugin>
+</gazebo>
+[INFO] [1796011903.877558495] [resource_manager]: Successful initialization of hardware 'left_wheel_controller'
+[INFO] [1796011903.877609029] [resource_manager]: 'configure' hardware 'left_wheel_controller' 
+[INFO] [1796011903.877618315] [gz_ros2_control]: System Successfully configured!
+[INFO] [1796011903.877636365] [resource_manager]: Successful 'configure' of hardware 'left_wheel_controller'
+[INFO] [1796011903.877645320] [resource_manager]: 'activate' hardware 'left_wheel_controller' 
+[INFO] [1796011903.877659723] [resource_manager]: Successful 'activate' of hardware 'left_wheel_controller'
+[INFO] [1796011903.877860057] [gz_ros2_control]: The position_proportional_gain has been set to: 0.1
+[INFO] [1796011903.877892681] [gz_ros2_control]: Loading joint: right_wheel_joint
+[INFO] [1796011903.877901105] [gz_ros2_control]: 	State:
+[INFO] [1796011903.877908247] [gz_ros2_control]: 		 velocity
+[INFO] [1796011903.877914968] [gz_ros2_control]: 		 position
+[INFO] [1796011903.877921519] [gz_ros2_control]: 	Command:
+[INFO] [1796011903.877931105] [gz_ros2_control]: 		 velocity
+[INFO] [1796011903.877965432] [gz_ros2_control]: Loading sensor: imu
+[INFO] [1796011903.877977943] [gz_ros2_control]: 	State:
+[WARN] [1796011903.877985645] [gz_ros2_control]: IMU sensor 'imu' not found in hardware_info, skipping.
+[INFO] [1796011903.877993569] [resource_manager]: Initialize hardware 'right_wheel_controller' 
+[WARN] [1796011903.878008644] [gz_ros2_control]: The ign_ros2_control plugin got renamed to gz_ros2_control.
+Update the <ros2_control> tag and gazebo plugin to
+<hardware>
+  <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+</hardware>
+<gazebo>
+  <plugin filename="gz_ros2_control-system"name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+    ...
+  </plugin>
+</gazebo>
+[INFO] [1796011903.878023198] [resource_manager]: Successful initialization of hardware 'right_wheel_controller'
+[INFO] [1796011903.878035739] [resource_manager]: 'configure' hardware 'right_wheel_controller' 
+[INFO] [1796011903.878042760] [gz_ros2_control]: System Successfully configured!
+[INFO] [1796011903.878055041] [resource_manager]: Successful 'configure' of hardware 'right_wheel_controller'
+[INFO] [1796011903.878062563] [resource_manager]: 'activate' hardware 'right_wheel_controller' 
+[INFO] [1796011903.878069976] [resource_manager]: Successful 'activate' of hardware 'right_wheel_controller'
+[INFO] [1796011903.878077458] [gz_ros2_control]: Loading controller_manager
+[INFO] [1796011904.120602824] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[INFO] [1796011904.139982211] [controller_manager]: Configuring controller 'joint_state_broadcaster'
+[INFO] [1796011904.140167230] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[INFO] [1796011905.687670844] [controller_manager]: Loading controller 'diffdrive_controller'
+[INFO] [1796011905.756617737] [controller_manager]: Configuring controller 'diffdrive_controller'

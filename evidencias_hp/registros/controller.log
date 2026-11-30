@@ -1,0 +1,178 @@
+[INFO] [1796012057.783676883] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796012057.819554941] [controller_server]: Creating controller server
+[INFO] [1796012059.254316073] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796012059.255263078] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1796012059.270329768] [controller_server]: Configuring controller interface
+[INFO] [1796012059.270609186] [controller_server]: getting goal checker plugins..
+[INFO] [1796012059.270784215] [controller_server]: Controller frequency set to 20.0000Hz
+[INFO] [1796012059.270855876] [local_costmap.local_costmap]: Configuring
+[INFO] [1796012059.349252857] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1796012059.393349370] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1796012059.461274912] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1796012059.461348497] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1796012059.468694081] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1796012059.537223434] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1796012059.542626436] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1796012059.548498416] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1796012059.556735949] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1796012059.573303170] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1796012059.625876661] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1796012059.629401386] [controller_server]: Critic plugin initialized
+[INFO] [1796012059.630035722] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1796012059.632855693] [controller_server]: Critic plugin initialized
+[INFO] [1796012059.633507536] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1796012059.634479724] [controller_server]: Critic plugin initialized
+[INFO] [1796012059.634981972] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1796012059.636700602] [controller_server]: Critic plugin initialized
+[INFO] [1796012059.637373740] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1796012059.638813023] [controller_server]: Critic plugin initialized
+[INFO] [1796012059.639310100] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1796012059.640155370] [controller_server]: Critic plugin initialized
+[INFO] [1796012059.640605058] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1796012059.641607610] [controller_server]: Critic plugin initialized
+[INFO] [1796012059.641720277] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1796012060.428840476] [controller_server]: Activating
+[INFO] [1796012060.428912578] [local_costmap.local_costmap]: Activating
+[INFO] [1796012060.428957012] [local_costmap.local_costmap]: Checking transform
+[INFO] [1796012060.429265521] [local_costmap.local_costmap]: start
+[INFO] [1796012060.633480596] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1796012061.491617833] [local_costmap.local_costmap]: Message Filter dropping message: frame 'turtlebot4/rplidar_link/rplidar' at time 53.824 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796012073.398874381] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1796012073.398979198] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[INFO] [1796012074.449839454] [controller_server]: Passing new path to controller.
+[INFO] [1796012075.499331985] [controller_server]: Passing new path to controller.
+[INFO] [1796012076.499338716] [controller_server]: Passing new path to controller.
+[INFO] [1796012077.549330926] [controller_server]: Passing new path to controller.
+[WARN] [1796012077.655563540] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012077.705047554] [controller_server]: No valid trajectories out of 419! 
+[INFO] [1796012078.549330925] [controller_server]: Passing new path to controller.
+[INFO] [1796012079.599336302] [controller_server]: Passing new path to controller.
+[WARN] [1796012079.855000301] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012079.904689099] [controller_server]: No valid trajectories out of 419! 
+[INFO] [1796012080.599325600] [controller_server]: Passing new path to controller.
+[WARN] [1796012080.855170281] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012080.904075255] [controller_server]: No valid trajectories out of 419! 
+[INFO] [1796012081.649337745] [controller_server]: Passing new path to controller.
+[INFO] [1796012082.699335049] [controller_server]: Passing new path to controller.
+[INFO] [1796012083.699339852] [controller_server]: Passing new path to controller.
+[WARN] [1796012084.055727932] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012084.104300039] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012084.154856166] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012084.206332886] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012084.256543102] [controller_server]: No valid trajectories out of 419! 
+[INFO] [1796012084.749332690] [controller_server]: Passing new path to controller.
+[WARN] [1796012084.855689939] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012084.904183555] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012084.956455451] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012085.656303309] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012085.705389904] [controller_server]: No valid trajectories out of 419! 
+[INFO] [1796012085.749340898] [controller_server]: Passing new path to controller.
+[INFO] [1796012086.799332291] [controller_server]: Passing new path to controller.
+[WARN] [1796012086.855369518] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012086.905103614] [controller_server]: No valid trajectories out of 419! 
+[INFO] [1796012087.849417734] [controller_server]: Passing new path to controller.
+[INFO] [1796012088.849382089] [controller_server]: Passing new path to controller.
+[INFO] [1796012089.899366630] [controller_server]: Passing new path to controller.
+[INFO] [1796012090.899349744] [controller_server]: Passing new path to controller.
+[INFO] [1796012091.949330367] [controller_server]: Passing new path to controller.
+[WARN] [1796012092.455442416] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012092.506061577] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012092.555636244] [controller_server]: No valid trajectories out of 419! 
+[INFO] [1796012092.949339713] [controller_server]: Passing new path to controller.
+[INFO] [1796012093.999344016] [controller_server]: Passing new path to controller.
+[INFO] [1796012094.999331223] [controller_server]: Passing new path to controller.
+[INFO] [1796012096.049331342] [controller_server]: Passing new path to controller.
+[INFO] [1796012097.099340050] [controller_server]: Passing new path to controller.
+[INFO] [1796012098.099330318] [controller_server]: Passing new path to controller.
+[WARN] [1796012098.654128492] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012098.707123030] [controller_server]: No valid trajectories out of 419! 
+[INFO] [1796012099.149329675] [controller_server]: Passing new path to controller.
+[INFO] [1796012100.149336420] [controller_server]: Passing new path to controller.
+[INFO] [1796012101.199376608] [controller_server]: Passing new path to controller.
+[INFO] [1796012102.249326504] [controller_server]: Passing new path to controller.
+[INFO] [1796012103.249448078] [controller_server]: Passing new path to controller.
+[INFO] [1796012104.299325928] [controller_server]: Passing new path to controller.
+[INFO] [1796012105.299330709] [controller_server]: Passing new path to controller.
+[INFO] [1796012106.349331654] [controller_server]: Passing new path to controller.
+[INFO] [1796012107.349328481] [controller_server]: Passing new path to controller.
+[INFO] [1796012108.399334282] [controller_server]: Passing new path to controller.
+[INFO] [1796012109.399336409] [controller_server]: Passing new path to controller.
+[INFO] [1796012110.449333487] [controller_server]: Passing new path to controller.
+[INFO] [1796012111.449345427] [controller_server]: Passing new path to controller.
+[INFO] [1796012112.499330803] [controller_server]: Passing new path to controller.
+[INFO] [1796012113.499366746] [controller_server]: Passing new path to controller.
+[WARN] [1796012114.054951424] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012114.105723521] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012114.155053639] [controller_server]: No valid trajectories out of 419! 
+[INFO] [1796012114.549334882] [controller_server]: Passing new path to controller.
+[INFO] [1796012115.599328974] [controller_server]: Passing new path to controller.
+[INFO] [1796012116.599329863] [controller_server]: Passing new path to controller.
+[WARN] [1796012117.054724039] [controller_server]: No valid trajectories out of 419! 
+[INFO] [1796012117.649405893] [controller_server]: Passing new path to controller.
+[INFO] [1796012118.649335704] [controller_server]: Passing new path to controller.
+[INFO] [1796012119.699339297] [controller_server]: Goal was canceled. Stopping the robot.
+[INFO] [1796012119.699424288] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[INFO] [1796012119.766915976] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1796012120.272686846] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012120.322270535] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012120.374310484] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012120.423558939] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012120.474151948] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012120.523796139] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012120.573542385] [controller_server]: No valid trajectories out of 419! 
+[INFO] [1796012120.817675157] [controller_server]: Passing new path to controller.
+[WARN] [1796012121.274247901] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012121.322505629] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012121.373335106] [controller_server]: No valid trajectories out of 419! 
+[INFO] [1796012121.867287912] [controller_server]: Passing new path to controller.
+[WARN] [1796012121.873027500] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012121.923083653] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012121.973990085] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012122.022794733] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012122.073588572] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012122.123345448] [controller_server]: No valid trajectories out of 419! 
+[INFO] [1796012122.867281464] [controller_server]: Passing new path to controller.
+[WARN] [1796012123.873992209] [controller_server]: No valid trajectories out of 419! 
+[INFO] [1796012123.917284327] [controller_server]: Passing new path to controller.
+[WARN] [1796012123.922545032] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012123.972215530] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012124.023797348] [controller_server]: No valid trajectories out of 419! 
+[INFO] [1796012124.917427905] [controller_server]: Passing new path to controller.
+[WARN] [1796012125.873246318] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012125.922965326] [controller_server]: No valid trajectories out of 419! 
+[INFO] [1796012125.967281112] [controller_server]: Passing new path to controller.
+[WARN] [1796012125.973086863] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012126.023525476] [controller_server]: No valid trajectories out of 419! 
+[INFO] [1796012126.967394271] [controller_server]: Passing new path to controller.
+[WARN] [1796012127.672491535] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012127.723496838] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012127.774059453] [controller_server]: No valid trajectories out of 419! 
+[WARN] [1796012127.823011730] [controller_server]: No valid trajectories out of 419! 
+[INFO] [1796012128.017283392] [controller_server]: Passing new path to controller.
+[INFO] [1796012129.067280151] [controller_server]: Passing new path to controller.
+[INFO] [1796012130.067288843] [controller_server]: Passing new path to controller.
+[INFO] [1796012131.117279312] [controller_server]: Passing new path to controller.
+[INFO] [1796012132.117282624] [controller_server]: Passing new path to controller.
+[INFO] [1796012133.167279516] [controller_server]: Passing new path to controller.
+[INFO] [1796012134.217299223] [controller_server]: Passing new path to controller.
+[INFO] [1796012135.217283390] [controller_server]: Passing new path to controller.
+[INFO] [1796012136.267359679] [controller_server]: Passing new path to controller.
+[INFO] [1796012137.267347490] [controller_server]: Passing new path to controller.
+[INFO] [1796012138.317295012] [controller_server]: Passing new path to controller.
+[INFO] [1796012139.170407631] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1796012139.170565867] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1796012139.170662520] [controller_server]: Deactivating
+[WARN] [1796012139.170695045] [controller_server]: [follow_path] [ActionServer] Requested to deactivate server but goal is still executing. Should check if action server is running before deactivating.
+[WARN] [1796012139.217760800] [controller_server]: [follow_path] [ActionServer] Stopping the thread per request.
+[INFO] [1796012139.217861380] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[INFO] [1796012139.219883977] [local_costmap.local_costmap]: Deactivating
+[INFO] [1796012139.229967622] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1796012139.240625864] [controller_server]: Cleaning up
+[INFO] [1796012139.241095632] [local_costmap.local_costmap]: Cleaning up
+[INFO] [1796012139.422660523] [controller_server]: Destroying bond (controller_server) to lifecycle manager.

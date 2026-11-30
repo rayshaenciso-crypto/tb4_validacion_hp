@@ -1,0 +1,3 @@
+[INFO] [1796011904.773647854] [spawner_diffdrive_controller]: waiting for service /controller_manager/list_controllers to become available...
+[INFO] [1796011905.747651723] [spawner_diffdrive_controller]: Loaded diffdrive_controller
+[INFO] [1796011905.854415952] [spawner_diffdrive_controller]: Configured and activated diffdrive_controller

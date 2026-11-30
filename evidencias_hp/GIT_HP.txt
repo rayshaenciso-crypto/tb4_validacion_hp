@@ -1,0 +1,39 @@
+## main...origin/main
+?? DIAGNOSTICO_TB4.md
+?? build/
+?? install/
+?? log/
+
+origin	https://github.com/rayshaenciso-crypto/tb4_validacion_final.git (fetch)
+origin	https://github.com/rayshaenciso-crypto/tb4_validacion_final.git (push)
+* main 9e59cc5 [origin/main] Implementacion final TurtleBot4 Humble - Validacion
+9e59cc5b24b43360b8c23fd4b2d1e72a04cbd803
+9e59cc5b24b43360b8c23fd4b2d1e72a04cbd803
+
+Diff frente a origin/main local:
+
+Archivos versionados:
+AGENTS.md
+PROMPT_MAESTRO.md
+src/tb4_autonomy/.gitignore
+src/tb4_autonomy/CHECKLIST.md
+src/tb4_autonomy/CMakeLists.txt
+src/tb4_autonomy/DISTRIBUCION_ZIP.md
+src/tb4_autonomy/GUIA_OPERACION.md
+src/tb4_autonomy/README.md
+src/tb4_autonomy/behavior_trees/urgent_route.xml
+src/tb4_autonomy/config/nav2_urgent.yaml
+src/tb4_autonomy/config/nav2_urgent.yaml.pre_tf
+src/tb4_autonomy/launch/laboratorio_sim.launch.py
+src/tb4_autonomy/launch/urgent_navigation.launch.py
+src/tb4_autonomy/maps/mapa_laboratorio_01.pgm
+src/tb4_autonomy/maps/mapa_laboratorio_01.yaml
+src/tb4_autonomy/package.xml
+src/tb4_autonomy/src/clear_urgent_goal_node.cpp
+src/tb4_autonomy/src/get_urgent_goal_node.cpp
+src/tb4_autonomy/src/log_status_node.cpp
+src/tb4_autonomy/src/navigation_goal_selector.cpp
+src/tb4_autonomy/src/priority_navigation_node.cpp
+src/tb4_autonomy/src/urgent_goal_completed_node.cpp
+src/tb4_autonomy/src/urgent_goal_node.cpp
+src/tb4_autonomy/worlds/laboratorio.sdf

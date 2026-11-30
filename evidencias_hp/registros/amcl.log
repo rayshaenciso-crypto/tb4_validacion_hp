@@ -1,0 +1,27 @@
+[INFO] [1796011968.015577960] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796011968.022021853] [amcl]: Creating
+[INFO] [1796011968.552062473] [amcl]: Configuring
+[INFO] [1796011968.552329247] [amcl]: initTransforms
+[INFO] [1796011968.583172936] [amcl]: initPubSub
+[INFO] [1796011968.600162486] [amcl]: Subscribed to map topic.
+[INFO] [1796011968.614173032] [amcl]: Received a 104 X 375 map @ 0.050 m/pix
+[INFO] [1796011968.723492336] [amcl]: Activating
+[INFO] [1796011968.723545344] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1796011968.997731860] [amcl]: createLaserObject
+[INFO] [1796011971.281793189] [amcl]: Message Filter dropping message: frame 'turtlebot4/rplidar_link/rplidar' at time 24.288 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[WARN] [1796011973.879647648] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1796011979.290855530] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1796011985.453833718] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1796011991.148264803] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796011992.761497815] [amcl]: initialPoseReceived
+[WARN] [1796011992.761640276] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 32.901000 but the latest data is at time 32.893000, when looking up transform from frame [base_link] to frame [odom])
+[INFO] [1796011992.761661557] [amcl]: Setting pose (32.901000): 0.016 -0.008 0.005
+[INFO] [1796012014.307421172] [amcl]: initialPoseReceived
+[WARN] [1796012014.307597391] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 39.977000 but the latest data is at time 39.973000, when looking up transform from frame [base_link] to frame [odom])
+[INFO] [1796012014.307633332] [amcl]: Setting pose (39.977000): -0.429 -0.065 0.005
+[INFO] [1796012036.002540794] [amcl]: initialPoseReceived
+[INFO] [1796012036.002650924] [amcl]: Setting pose (46.860000): -1.019 -0.068 0.034
+[WARN] [1796012645.922728557] [amcl]: New subscription discovered on topic '/tf', requesting incompatible QoS. No messages will be sent to it. Last incompatible policy: DURABILITY_QOS_POLICY

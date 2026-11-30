@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<root main_tree_to_execute="MainTree">
+
+  <BehaviorTree ID="MainTree">
+
+    <RecoveryNode name="PriorityNavigation"
+                  number_of_retries="100">
+
+      <ReactiveFallback name="SafetyAndNavigation">
+
+        <!-- SUPERVISION DE BATERIA -->
+
+        <ReactiveSequence name="BatteryProtection">
+
+          <IsBatteryLow
+            min_battery="0.20"
+            battery_topic="/battery_state"
+            is_voltage="false"/>
+
+          <Sequence name="LowBatteryRecovery">
+
+            <Fallback name="RecoveryAttempt">
+
+              <Sequence name="RecoveryMovement">
+
+                <BackUp
+                  backup_dist="0.10"
+                  backup_speed="0.10"/>
+
+                <Spin
+                  spin_dist="1.57"/>
+
+              </Sequence>
+
+              <AlwaysSuccess/>
+
+            </Fallback>
+
+            <Repeat num_cycles="-1">
+              <Wait wait_duration="1.0"/>
+            </Repeat>
+
+          </Sequence>
+
+        </ReactiveSequence>
+
+        <!-- NAVEGACION NORMAL Y URGENTE -->
+
+        <ReactiveSequence name="NavigationCycle">
+
+          <NavigationGoalSelector
+            normal_goal="{goal}"
+            selected_goal="{selected_goal}"
+            urgent_active="{urgent_active}"
+            urgent_generation="{urgent_generation}"
+            completed_generation="{completed_generation}"/>
+
+          <PipelineSequence name="NavigateSelectedGoal">
+
+            <RateController hz="1.0">
+
+              <ComputePathToPose
+                goal="{selected_goal}"
+                path="{path}"
+                planner_id="GridBased"/>
+
+            </RateController>
+
+            <FollowPath
+              path="{path}"
+              controller_id="FollowPath"/>
+
+          </PipelineSequence>
+
+          <UrgentGoalCompleted
+            urgent_generation="{urgent_generation}"
+            urgent_active="{urgent_active}"
+            completed_generation="{completed_generation}"/>
+
+        </ReactiveSequence>
+
+      </ReactiveFallback>
+
+      <AlwaysSuccess/>
+
+    </RecoveryNode>
+
+  </BehaviorTree>
+
+</root>

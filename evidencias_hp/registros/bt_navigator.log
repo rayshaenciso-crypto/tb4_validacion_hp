@@ -1,0 +1,23 @@
+[INFO] [1796012057.529319166] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796012057.529490257] [bt_navigator]: Creating
+[INFO] [1796012060.057670398] [bt_navigator]: Configuring
+[INFO] [1796012064.655403818] [bt_navigator]: Activating
+[INFO] [1796012064.868266942] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1796012073.377305333] [bt_navigator]: Begin navigating from current location (-1.01, -0.07) to (-0.98, -4.79)
+[ERROR] [1796012119.678550850] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[WARN] [1796012119.679460700] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[INFO] [1796012139.170474595] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1796012139.170591378] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[INFO] [1796012139.170677109] [bt_navigator]: Deactivating
+[WARN] [1796012139.170713000] [bt_navigator]: [navigate_to_pose] [ActionServer] Requested to deactivate server but goal is still executing. Should check if action server is running before deactivating.
+[ERROR] [1796012139.200449038] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[WARN] [1796012139.200716783] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[INFO] [1796012139.205203167] [bt_navigator]: Goal canceled
+[WARN] [1796012139.205279980] [bt_navigator]: [navigate_to_pose] [ActionServer] Stopping the thread per request.
+[INFO] [1796012139.207030113] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1796012139.221964179] [bt_navigator]: Cleaning up
+[INFO] [1796012139.758071856] [bt_navigator]: Completed Cleaning up
+[INFO] [1796012139.758139160] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.

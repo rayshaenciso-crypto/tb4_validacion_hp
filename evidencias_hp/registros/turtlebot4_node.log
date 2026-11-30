@@ -1,0 +1,27 @@
+[INFO] [1796011901.902131513] [turtlebot4_node]: Init Turtlebot4 Node Main
+[INFO] [1796011903.445602105] [turtlebot4_node]: Buttons Init
+[INFO] [1796011903.452868826] [turtlebot4_node]: Init Display
+[INFO] [1796011903.455861582] [turtlebot4_node]: Leds Init
+[INFO] [1796011903.466195103] [turtlebot4_node]: Turtlebot4 standard running.
+[INFO] [1796011905.426241626] [turtlebot4_node]: OAKD stopped
+[INFO] [1796011905.426300475] [turtlebot4_node]: RPLIDAR stopped
+[ERROR] [1796011935.432321089] [turtlebot4_node]: Service oakd/stop_camera unavailable.
+[ERROR] [1796011935.442663598] [turtlebot4_node]: Service stop_motor unavailable.
+[INFO] [1796012073.960896478] [turtlebot4_node]: OAKD started
+[INFO] [1796012073.961017720] [turtlebot4_node]: RPLIDAR started
+[ERROR] [1796012103.976395187] [turtlebot4_node]: Service oakd/start_camera unavailable.
+[ERROR] [1796012103.987047384] [turtlebot4_node]: Service start_motor unavailable.
+[INFO] [1796012121.417904450] [turtlebot4_node]: Docking
+[INFO] [1796012121.417966034] [turtlebot4_node]: Waiting for dock action server
+[INFO] [1796012122.418666465] [turtlebot4_node]: dock action server available, sending goal
+[INFO] [1796012122.420144054] [turtlebot4_node]: dock goal accepted by server, waiting for result
+[INFO] [1796012123.278093728] [turtlebot4_node]: Docking
+[INFO] [1796012123.278167767] [turtlebot4_node]: Waiting for dock action server
+[INFO] [1796012124.278902375] [turtlebot4_node]: dock action server available, sending goal
+[ERROR] [1796012124.279449924] [turtlebot4_node]: dock goal was rejected by server
+[ERROR] [1796012222.274516449] [turtlebot4_node]: dock goal was aborted
+[INFO] [1796012640.972774957] [turtlebot4_node]: Docking
+[INFO] [1796012640.972885957] [turtlebot4_node]: Waiting for dock action server
+[INFO] [1796012641.973467822] [turtlebot4_node]: dock action server available, sending goal
+[INFO] [1796012641.974199603] [turtlebot4_node]: dock goal accepted by server, waiting for result
+[ERROR] [1796012737.164536311] [turtlebot4_node]: dock goal was aborted

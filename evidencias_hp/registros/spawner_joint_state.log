@@ -1,0 +1,3 @@
+[INFO] [1796011902.354380343] [spawner_joint_state_broadcaster]: waiting for service /controller_manager/list_controllers to become available...
+[INFO] [1796011904.137509706] [spawner_joint_state_broadcaster]: Loaded joint_state_broadcaster
+[INFO] [1796011904.203737568] [spawner_joint_state_broadcaster]: Configured and activated joint_state_broadcaster

@@ -1,0 +1,22 @@
+1796012056.8796039 [INFO] [launch]: All log files can be found below ~/.ros/log/2026-11-29-23-14-16-878025-HP-62615
+1796012056.8798966 [INFO] [launch]: Default logging verbosity is set to INFO
+1796012056.8861074 [INFO] [launch.user]: [TB4] use_sim_time: true
+1796012056.8863156 [INFO] [launch.user]: [TB4] Battery topic: /battery_state
+1796012056.8865428 [INFO] [launch.user]: [TB4] Behavior Tree: /tmp/tb4_bt_g7vx9_we.xml
+1796012057.1787162 [INFO] [controller_server-1]: process started with pid [62618]
+1796012057.1790712 [INFO] [smoother_server-2]: process started with pid [62620]
+1796012057.1792235 [INFO] [planner_server-3]: process started with pid [62622]
+1796012057.1794267 [INFO] [behavior_server-4]: process started with pid [62624]
+1796012057.1797302 [INFO] [bt_navigator-5]: process started with pid [62626]
+1796012057.1800783 [INFO] [waypoint_follower-6]: process started with pid [62628]
+1796012057.1803005 [INFO] [velocity_smoother-7]: process started with pid [62630]
+1796012057.1804390 [INFO] [lifecycle_manager-8]: process started with pid [62632]
+1796012139.1707041 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1796012139.4855430 [INFO] [velocity_smoother-7]: process has finished cleanly [pid 62630]
+1796012139.5365455 [INFO] [waypoint_follower-6]: process has finished cleanly [pid 62628]
+1796012139.5566385 [INFO] [smoother_server-2]: process has finished cleanly [pid 62620]
+1796012139.6204846 [INFO] [lifecycle_manager-8]: process has finished cleanly [pid 62632]
+1796012139.6602733 [INFO] [behavior_server-4]: process has finished cleanly [pid 62624]
+1796012139.7559218 [INFO] [controller_server-1]: process has finished cleanly [pid 62618]
+1796012139.8330276 [INFO] [planner_server-3]: process has finished cleanly [pid 62622]
+1796012139.9528170 [INFO] [bt_navigator-5]: process has finished cleanly [pid 62626]

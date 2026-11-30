@@ -1,0 +1,17 @@
+[INFO] [1796011902.407761886] [motion_control]: Enabling REFLEX_BUMP
+[INFO] [1796011902.408004357] [motion_control]: Enabling REFLEX_CLIFF
+[INFO] [1796011902.411366306] [motion_control]: Enabling REFLEX_STUCK
+[INFO] [1796011902.414185285] [motion_control]: Enabling REFLEX_WHEEL_DROP
+[INFO] [1796012122.419818750] [motion_control]: Received new dock servo goal
+[WARN] [1796012122.456402668] [motion_control]: Ignoring velocities commanded while an autonomous behavior is running!
+[INFO] [1796012124.279246105] [motion_control]: Received new dock servo goal
+[WARN] [1796012124.279297037] [motion_control]: A docking behavior is already running, reject
+[WARN] [1796012126.007014187] [motion_control]: Ignoring velocities commanded while an autonomous behavior is running!
+[WARN] [1796012129.557448549] [motion_control]: Ignoring velocities commanded while an autonomous behavior is running!
+[WARN] [1796012133.007677765] [motion_control]: Ignoring velocities commanded while an autonomous behavior is running!
+[WARN] [1796012136.458162142] [motion_control]: Ignoring velocities commanded while an autonomous behavior is running!
+[INFO] [1796012222.273859030] [motion_control]: Dock Servo Goal Exceeded Runtime
+[INFO] [1796012222.273958836] [motion_control]: Dock Servo Goal Aborted
+[INFO] [1796012641.973853316] [motion_control]: Received new dock servo goal
+[INFO] [1796012737.164185830] [motion_control]: Dock Servo Goal Exceeded Runtime
+[INFO] [1796012737.164267185] [motion_control]: Dock Servo Goal Aborted

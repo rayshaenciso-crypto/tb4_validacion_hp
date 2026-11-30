@@ -1,0 +1,19 @@
+[INFO] [1796011968.059334340] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796011968.059553931] [map_server]: Creating
+[INFO] [1796011968.503621955] [map_server]: Configuring
+[INFO] [1796011968.503725013] [map_io]: Loading yaml file: ~/tb4_validacion_final/install/tb4_autonomy/share/tb4_autonomy/maps/mapa_laboratorio_01.yaml
+[INFO] [1796011968.504146939] [map_io]: resolution: 0.05
+[INFO] [1796011968.504168355] [map_io]: origin[0]: -3.9
+[INFO] [1796011968.504181951] [map_io]: origin[1]: -11.3
+[INFO] [1796011968.504192909] [map_io]: origin[2]: 0
+[INFO] [1796011968.504200709] [map_io]: free_thresh: 0.25
+[INFO] [1796011968.504211818] [map_io]: occupied_thresh: 0.65
+[INFO] [1796011968.504223519] [map_io]: mode: trinary
+[INFO] [1796011968.504234257] [map_io]: negate: 0
+[INFO] [1796011968.510477017] [map_io]: Loading image_file: ~/tb4_validacion_final/install/tb4_autonomy/share/tb4_autonomy/maps/mapa_laboratorio_01.pgm
+[INFO] [1796011968.522421320] [map_io]: Read map ~/tb4_validacion_final/install/tb4_autonomy/share/tb4_autonomy/maps/mapa_laboratorio_01.pgm: 104 X 375 map @ 0.05 m/cell
+[INFO] [1796011968.613508454] [map_server]: Activating
+[INFO] [1796011968.613889705] [map_server]: Creating bond (map_server) to lifecycle manager.

@@ -1,0 +1,17 @@
+[INFO] [1796011981.328162763] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796011981.328305437] [rviz2]: OpenGl version: 4.6 (GLSL 4.6)
+[INFO] [1796011981.360384452] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796011982.344154766] [rviz]: Message Filter dropping message: frame 'turtlebot4/rplidar_link/rplidar' at time 29.120 for reason 'discarding message because the queue is full'
+[INFO] [1796011985.004593469] [rviz2]: Trying to create a map of size 104 x 375 using 1 swatches
+[ERROR] [1796011985.036172557] [rviz2]: Vertex Program:rviz/glsl120/indexed_8bit_image.vert Fragment Program:rviz/glsl120/indexed_8bit_image.frag GLSL link result : 
+active samplers with a different type refer to the same texture image unit
+[INFO] [1796011989.671517008] [rviz]: Message Filter dropping message: frame 'turtlebot4/rplidar_link/rplidar' at time 31.633 for reason 'discarding message because the queue is full'
+[INFO] [1796011992.761170009] [rviz2]: Setting estimate pose: Frame:map, Position(0.0157824, -0.00779264, 0), Orientation(0, 0, 0.00249822, 0.999997) = Angle: 0.00499644
+[INFO] [1796012008.028748470] [rviz]: Message Filter dropping message: frame 'turtlebot4/rplidar_link/rplidar' at time 33.760 for reason 'discarding message because the queue is full'
+[INFO] [1796012014.307195079] [rviz2]: Setting estimate pose: Frame:map, Position(-0.429049, -0.0647603, 0), Orientation(0, 0, 0.00249821, 0.999997) = Angle: 0.00499643
+[INFO] [1796012026.323546457] [rviz]: Message Filter dropping message: frame 'turtlebot4/rplidar_link/rplidar' at time 33.792 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1796012036.002301624] [rviz2]: Setting estimate pose: Frame:map, Position(-1.01942, -0.0677101, 0), Orientation(0, 0, 0.0171984, 0.999852) = Angle: 0.0343985
+[INFO] [1796012060.656534826] [rviz2]: Trying to create a map of size 60 x 60 using 1 swatches
+[INFO] [1796012064.398199534] [rviz2]: Trying to create a map of size 104 x 375 using 1 swatches
+[INFO] [1796012073.376337735] [rviz_navigation_dialog_action_client]: NavigateToPose will be called using the BT Navigator's default behavior tree.
+[ERROR] [1796012707.755874076] [rviz_navigation_dialog_action_client]: navigate_to_pose action server is not available. Is the initial pose set?
